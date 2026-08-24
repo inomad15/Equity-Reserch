@@ -1,0 +1,13 @@
+
+# === 자격증명 (커밋 절대 금지) — 2026-08-24 마스터 타워 유지보수 1단계 ===
+# mojito(KIS SDK)는 token.dat을 상대 경로로 저장한다(koreainvestment.py:403).
+# 파일 위치가 cwd에 종속되며, 내용에는 access_token뿐 아니라
+# api_key·api_secret이 평문으로 들어간다(만료되지 않음).
+# 따라서 KIS를 건드릴 가능성이 있는 모든 저장소에서 선제 차단한다.
+token.dat
+*.token
+secrets.env
+.env
+.env.*
+*.key
+*.pem
